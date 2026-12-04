@@ -20,7 +20,7 @@ export default function PrivacyPolicyPage() {
             <div className="legal-eyebrow">Legal & Compliance</div>
             <h1 className="legal-title">Privacy Policy</h1>
             <div className="legal-meta">
-              <span><strong>Last updated:</strong> November 23, 2026</span>
+              <span><strong>Last updated:</strong> December 5, 2026</span>
               <span><strong>Contact:</strong> <a href="mailto:contact@hellosakhee.com" style={{ color: 'inherit' }}>contact@hellosakhee.com</a></span>
             </div>
           </header>
@@ -33,7 +33,7 @@ export default function PrivacyPolicyPage() {
               <li><a href="#data-collected" className="legal-toc-link">3. Information We Collect</a></li>
               <li><a href="#data-use" className="legal-toc-link">4. How We Use Your Data</a></li>
               <li><a href="#service-providers" className="legal-toc-link">5. Service Providers & Sub-processors</a></li>
-              <li><a href="#advertising-analytics" className="legal-toc-link">6. Advertising and Analytics (Meta Pixel)</a></li>
+              <li><a href="#advertising-analytics" className="legal-toc-link">6. Advertising and Analytics (Meta Pixel & Meta Mobile SDK)</a></li>
               <li><a href="#google-user-data" className="legal-toc-link">7. Google User Data</a></li>
               <li><a href="#retention-deletion" className="legal-toc-link">8. Data Retention & Deletion</a></li>
               <li><a href="#security" className="legal-toc-link">9. Security</a></li>
@@ -98,6 +98,9 @@ export default function PrivacyPolicyPage() {
                 <li>
                   <strong>Technical Diagnostics & Logs:</strong> Basic technical logs, IP address data, device model, and error crash logs used strictly to diagnose malfunctions and ensure application integrity.
                 </li>
+                <li>
+                  <strong>Optional Health & Movement Data (Apple HealthKit & Google Health Connect):</strong> Only if you explicitly grant permission on your device, Hello Sakhee reads read-only activity and sleep metrics—specifically: steps, active calories burned, distance, exercise sessions, and sleep—via Apple Health (HealthKit) on iOS and Health Connect on Android. Hello Sakhee never writes data back to Apple Health or Health Connect.
+                </li>
               </ul>
             </section>
 
@@ -118,6 +121,22 @@ export default function PrivacyPolicyPage() {
               <p>
                 <strong>We do not sell your personal data.</strong> Your personal information is never sold, rented, or traded to data brokers or third parties.
               </p>
+              <div className="legal-highlight-box">
+                <p>
+                  <strong>Apple HealthKit & Google Health Connect Data Use:</strong>
+                </p>
+                <ul>
+                  <li>
+                    HealthKit and Health Connect data is used solely to display your daily movement and wellbeing overview inside the app.
+                  </li>
+                  <li>
+                    Health data obtained through Apple HealthKit or Google Health Connect is <strong>NEVER</strong> sold, <strong>NEVER</strong> shared with Meta or third-party advertisers/data brokers, and <strong>NEVER</strong> used for advertising, marketing, or data mining.
+                  </li>
+                  <li>
+                    For Android users, Hello Sakhee's use of information received from Health Connect adheres to the <strong>Google Health Connect Permissions Policy</strong>, including the <strong>Limited Use</strong> requirements.
+                  </li>
+                </ul>
+              </div>
             </section>
 
             <section id="service-providers" className="legal-section">
@@ -137,7 +156,7 @@ export default function PrivacyPolicyPage() {
             </section>
 
             <section id="advertising-analytics" className="legal-section">
-              <h2 className="legal-section-title"><a href="#advertising-analytics">6. Advertising and Analytics (Meta Pixel)</a></h2>
+              <h2 className="legal-section-title"><a href="#advertising-analytics">6. Advertising and Analytics (Meta Pixel & Meta Mobile SDK)</a></h2>
               <p>
                 To measure the effectiveness of our marketing campaigns, understand user engagement, and display relevant announcements for Hello Sakhee on social platforms, our website utilizes the <strong>Meta Pixel (Pixel ID: 1652211502434417)</strong> operated by Meta Platforms, Inc. (1601 Willow Road, Menlo Park, CA 94025, USA).
               </p>
@@ -148,7 +167,13 @@ export default function PrivacyPolicyPage() {
                 <strong>Data Processed:</strong> Meta may collect technical information including HTTP headers, IP address, device and browser identifiers, pixel ID, and cookie information. This data is handled in accordance with Meta’s Data Policy (available at <a href="https://www.facebook.com/about/privacy/" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--terracotta)', fontWeight: 600 }}>facebook.com/about/privacy</a>).
               </p>
               <p>
-                <strong>Opt-Out Controls:</strong> You can manage or disable personalized advertising by adjusting your preferences in your Facebook Ad Settings (<a href="https://www.facebook.com/adpreferences" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--terracotta)', fontWeight: 600 }}>facebook.com/adpreferences</a>) or via industry opt-out portals such as the Digital Advertising Alliance (<a href="https://www.aboutads.info/choices" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--terracotta)', fontWeight: 600 }}>aboutads.info/choices</a>).
+                <strong>Mobile App (Meta Mobile SDK):</strong> The Hello Sakhee iOS and Android app uses the <strong>Meta SDK (App ID: 1008184515664949)</strong> solely to measure app install and conversion campaign attribution (e.g., app open, install, and subscription attribution events).
+              </p>
+              <p>
+                On iOS, access to the device advertising identifier (<strong>IDFA</strong>) is requested only after your explicit consent through Apple's App Tracking Transparency (<strong>ATT</strong>) prompt; on Android, it uses the Android Advertising ID (<strong>AAID</strong>) per device settings. Personal chat messages, onboarding/health answers, and Apple HealthKit / Google Health Connect metrics are <strong>NEVER</strong> shared with Meta.
+              </p>
+              <p>
+                <strong>Opt-Out Controls:</strong> You can manage or disable personalized advertising by adjusting your preferences in your Facebook Ad Settings (<a href="https://www.facebook.com/adpreferences" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--terracotta)', fontWeight: 600 }}>facebook.com/adpreferences</a>) or via industry opt-out portals such as the Digital Advertising Alliance (<a href="https://www.aboutads.info/choices" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--terracotta)', fontWeight: 600 }}>aboutads.info/choices</a>). On mobile devices, you can decline the App Tracking Transparency prompt on iOS or disable tracking anytime in <strong>iOS Settings → Privacy & Security → Tracking</strong>, and reset or delete your Advertising ID in <strong>Android Settings → Privacy → Ads</strong>.
               </p>
             </section>
 
