@@ -20,7 +20,7 @@ export default function PrivacyPolicyPage() {
             <div className="legal-eyebrow">Legal & Compliance</div>
             <h1 className="legal-title">Privacy Policy</h1>
             <div className="legal-meta">
-              <span><strong>Last updated:</strong> December 5, 2026</span>
+              <span><strong>Last updated:</strong> December 7, 2026</span>
               <span><strong>Contact:</strong> <a href="mailto:contact@hellosakhee.com" style={{ color: 'inherit' }}>contact@hellosakhee.com</a></span>
             </div>
           </header>
@@ -75,7 +75,7 @@ export default function PrivacyPolicyPage() {
               <p>We collect information directly from you, through your device, and via authenticated third-party sign-in providers to deliver and operate our services:</p>
               <ul>
                 <li>
-                  <strong>Account Information:</strong> When you register and sign in through Google or Apple sign-in, we receive your name, email address, and profile photo.
+                  <strong>Account Information:</strong> When you register with an email address and password, or sign in through Google or Apple, we receive your email address and, where provided, your name and profile photo.
                 </li>
                 <li>
                   <strong>Profile and Onboarding Answers:</strong> Any responses and preferences you choose to provide during onboarding and within your profile, including your chosen primary goal category, life stage, age band, and personal growth interests.
@@ -99,7 +99,7 @@ export default function PrivacyPolicyPage() {
                   <strong>Technical Diagnostics & Logs:</strong> Basic technical logs, IP address data, device model, and error crash logs used strictly to diagnose malfunctions and ensure application integrity.
                 </li>
                 <li>
-                  <strong>Optional Health & Movement Data (Apple HealthKit & Google Health Connect):</strong> Only if you explicitly grant permission on your device, Hello Sakhee reads read-only activity and sleep metrics—specifically: steps, active calories burned, distance, exercise sessions, and sleep—via Apple Health (HealthKit) on iOS and Health Connect on Android. Hello Sakhee never writes data back to Apple Health or Health Connect.
+                  <strong>Optional Health & Movement Data (Apple HealthKit & Google Health Connect):</strong> Only if you explicitly grant permission on your device, Hello Sakhee reads read-only activity and sleep metrics—specifically: steps, active calories burned, distance, exercise sessions, and sleep—via Apple Health (HealthKit) on iOS and Health Connect on Android. Hello Sakhee never writes data back to Apple Health or Health Connect. Your daily totals for steps, active calories, distance, exercise and sleep are sent to our servers and stored with your account, to show your history and insights.
                 </li>
               </ul>
             </section>
@@ -116,7 +116,7 @@ export default function PrivacyPolicyPage() {
                 <li>To secure the platform, prevent fraudulent or abusive behaviour, and address technical bugs.</li>
               </ul>
               <p>
-                <strong>AI Conversation Handling:</strong> Chat messages you send to the AI companion are transmitted securely to our AI inference provider solely to generate real-time conversational responses. Human staff members can inspect a conversation transcript <em>only</em> if the conversation is escalated to them (such as for critical safety reasons, emergency flag triggers, or a direct member request for human assistance) or when content is explicitly reported for moderation.
+                <strong>AI Conversation Handling:</strong> Chat messages you send to the AI companion are transmitted securely to our AI inference provider solely to generate real-time conversational responses. Authorised administrators can read members' conversations with Sakhee, including ones that have not been escalated, for member safety, moderation and service quality. These views are logged.
               </p>
               <p>
                 <strong>We do not sell your personal data.</strong> Your personal information is never sold, rented, or traded to data brokers or third parties.
@@ -127,7 +127,7 @@ export default function PrivacyPolicyPage() {
                 </p>
                 <ul>
                   <li>
-                    HealthKit and Health Connect data is used solely to display your daily movement and wellbeing overview inside the app.
+                    HealthKit and Health Connect data is stored on our servers with your account and used solely to show your movement and wellbeing overview, history and insights inside the app.
                   </li>
                   <li>
                     Health data obtained through Apple HealthKit or Google Health Connect is <strong>NEVER</strong> sold, <strong>NEVER</strong> shared with Meta or third-party advertisers/data brokers, and <strong>NEVER</strong> used for advertising, marketing, or data mining.
@@ -167,7 +167,7 @@ export default function PrivacyPolicyPage() {
                 <strong>Data Processed:</strong> Meta may collect technical information including HTTP headers, IP address, device and browser identifiers, pixel ID, and cookie information. This data is handled in accordance with Meta’s Data Policy (available at <a href="https://www.facebook.com/about/privacy/" target="_blank" rel="noopener noreferrer" style={{ color: 'var(--terracotta)', fontWeight: 600 }}>facebook.com/about/privacy</a>).
               </p>
               <p>
-                <strong>Mobile App (Meta Mobile SDK):</strong> The Hello Sakhee iOS and Android app uses the <strong>Meta SDK (App ID: 1008184515664949)</strong> solely to measure app install and conversion campaign attribution (e.g., app open, install, and subscription attribution events).
+                <strong>Mobile App (Meta Mobile SDK):</strong> The Hello Sakhee iOS and Android app uses the <strong>Meta SDK (App ID: 1008184515664949)</strong> to measure advertising campaigns. It sends Meta: app install and open, account registration (with sign-up method), onboarding completed, first daily task completed, free trial started, and purchases (with amount and currency).
               </p>
               <p>
                 On iOS, access to the device advertising identifier (<strong>IDFA</strong>) is requested only after your explicit consent through Apple's App Tracking Transparency (<strong>ATT</strong>) prompt; on Android, it uses the Android Advertising ID (<strong>AAID</strong>) per device settings. Personal chat messages, onboarding/health answers, and Apple HealthKit / Google Health Connect metrics are <strong>NEVER</strong> shared with Meta.
@@ -205,7 +205,7 @@ export default function PrivacyPolicyPage() {
                 We retain your personal data for as long as your account remains active and as required to provide the services you have requested.
               </p>
               <p>
-                <strong>In-App Account Deletion:</strong> You have the complete right and ability to permanently delete your account and all associated personal content at any time directly inside the mobile app by navigating to <strong>Settings &gt; Delete account</strong>. Initiating this deletion will permanently purge your profile, AI conversation history, community posts, comments, and media from our active database. This action is irreversible.
+                <strong>In-App Account Deletion:</strong> You have the complete right and ability to permanently delete your account and all associated personal content at any time directly inside the mobile app by navigating to <strong>Settings &gt; Delete account</strong>. Deleting your account permanently removes your profile, AI conversation history, posts and comments from our active database. Uploaded photos and videos may remain in our storage for a period afterwards; email <a href="mailto:contact@hellosakhee.com" style={{ color: 'var(--terracotta)', fontWeight: 600 }}>contact@hellosakhee.com</a> to have them removed. This action is irreversible.
               </p>
               <p>
                 <strong>Manual Requests:</strong> You may also email our team at <a href="mailto:contact@hellosakhee.com" style={{ color: 'var(--terracotta)', fontWeight: 600 }}>contact@hellosakhee.com</a> to request access to, correction of, or deletion of your personal data.
